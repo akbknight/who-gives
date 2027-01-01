@@ -33,7 +33,12 @@
     const near = ([, n]) => (n === ` ${typed} ` ? 0 : n.startsWith(" " + typed) ? 1 : n.includes(" " + typed) ? 2 : 3);   // the name itself first, then by size
     const found = rows.filter(([r, n]) => !typed || (code && r[2] === code) || words.every((w) => n.includes(" " + w)));
     const hit = (typed && !code ? found.sort((a, b) => near(a) - near(b)) : found).map(([r]) => r), part = hit.slice(0, shown);
-    host.innerHTML = part.length ? ROWS.table(k, part, hit.length <= 3 ? 5 : 3) : `<p class="none">No name like that among the ${rows.length.toLocaleString("en-US")} biggest ${SAY[k]}. Try one word of it, or search all nonprofits at <a href="https://projects.propublica.org/nonprofits/">ProPublica</a>.</p>`;
+    if (!hit.length) {                                     // maybe it's in the other list
+      const o = k === "givers" ? "receivers" : "givers", others = await load(o).catch(() => []), n = others.filter(([, x]) => words.every((w) => x.includes(" " + w))).length;
+      if (mine !== ask) return;
+      host.innerHTML = `<p class="none">No name like that among the ${rows.length.toLocaleString("en-US")} biggest ${SAY[k]}. ` + (n ? `<button class="link" type="button" id="other">Look at ${n.toLocaleString("en-US")} ${n === 1 ? SAY[o].replace("charities", "charity").replace("givers", "giver") : SAY[o]}</button> with it.</p>` : `Try one word of it, or search all nonprofits at <a href="https://projects.propublica.org/nonprofits/">ProPublica</a>.</p>`);
+      if (n) $("other").addEventListener("click", () => document.querySelector(`[data-list=${o}]`).click());
+    } else host.innerHTML = ROWS.table(k, part, hit.length <= 3 ? 5 : 3);
     more.hidden = hit.length <= shown;
     count.textContent = !hit.length ? "" : typed ? `${part.length === hit.length ? "" : part.length + " of "}${hit.length.toLocaleString("en-US")} found` : `The ${part.length} biggest of ${rows.length.toLocaleString("en-US")}`;
   }
