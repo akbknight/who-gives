@@ -51,6 +51,7 @@ D=pd.read_pickle(f'{RAW}/daf.pkl'); t=D[D.y.between(2020,2025)].groupby('y').agg
 a=D[D.y==2024].drop_duplicates('ein',keep='last').set_index('ein'); b=D[D.y==2025].drop_duplicates('ein',keep='last').set_index('ein'); s=b.nlargest(40,'held').reset_index(); s['name']=[name(e) for e in s.ein]
 for f in ('got','gave','held'): s[f+'_2024']=s.ein.map(a[f])
 s[['ein','name','end','got','gave','held','got_2024','gave_2024','held_2024']].to_csv(f'{DATA}/fund_sponsors.csv',index=False)
+m_=pd.concat([D[D.y==2024].groupby('ein').held.sum(),D[D.y==2025].groupby('ein').gave.sum()],axis=1,join='inner'); N['funds_payout']=100*m_.gave.sum()/m_.held.sum()   # what came out in 2025, of what the same sponsors held a year before
 toF=u[u.to_ein.isin(SP)]; big=b.nlargest(40,'held').index; N['to_big_sponsors']=u[u.to_ein.isin(big)].usd.sum(); N['to_big_sponsors_same']=[use_b[y][use_b[y].to_ein.isin(big)].usd.sum() for y in (2024,2025)]; N['to_big_sponsors_2024']=use[2024][use[2024].to_ein.isin(big)].usd.sum()
 
 # --- the lookup: the 1,000 biggest givers and the 3,000 biggest receivers
