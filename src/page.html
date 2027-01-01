@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Who gives in America, Akshay Kumar</title>
+<meta name="description" content="Giving hit a record in 2025 while the government cancelled grants. I read the tax returns of charities and foundations to see who gives, where it goes and if the givers filled the hole.">
+<link rel="canonical" href="https://akbknight.github.io/who-gives/">
+<meta property="og:title" content="Who gives in America">
+<meta property="og:description" content="Giving hit a record in 2025 while the government cancelled grants. I read the tax returns to see who gives, where it goes and if the givers filled the hole.">
+<meta property="og:url" content="https://akbknight.github.io/who-gives/">
+<meta property="og:image" content="https://akbknight.github.io/brand/card.png">
+<link rel="icon" href="https://akbknight.github.io/brand/favicon.svg" type="image/svg+xml">
+<script>(function(){try{var t=localStorage.getItem("ak-theme");if(t!=="light"&&t!=="dark")t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.dataset.theme=t}catch(e){}})()</script>
+<link rel="stylesheet" href="assets/greenbar.css">
+<link rel="stylesheet" href="src/page.css">
+</head>
+<body>
+<header class="wrap top">
+  <a class="name" href="https://akbknight.github.io/"><svg viewBox="0 0 120 120" aria-hidden="true"><path d="M12 104 54 16v88M26 70h28M104 16 54 56l50 48"/></svg>Akshay Kumar</a>
+  <nav aria-label="Main"><a href="https://akbknight.github.io/#projects">All projects</a><a class="keep" href="https://github.com/akbknight/who-gives">Code</a></nav>
+</header>
+<main class="wrap">
+
+<div class="intro hero">
+  <div>
+    <h1><span>Giving hit a record in 2025.</span> <span>It didn't make up for the cuts.</span></h1>
+    <p class="lede">Americans gave <a href="https://givingusa.org/giving-usa-charitable-giving-rose-to-617-20-billion-in-2025-surpassing-the-600-billion-mark-for-the-first-time/">$617 billion</a> to charity, more than ever. In the same year the government <a href="https://www.urban.org/research/publication/prevalence-persistence-and-financial-implications-government-funding">cancelled grants to charities</a>. I read the tax returns to see who gives, where it goes, and if the givers filled the hole.</p>
+  </div>
+  <figure class="ledger">
+    <figcaption>{{aid_n}} American charities that work abroad, 2025 against 2024, in millions of dollars</figcaption>
+    <table>
+      <tbody>
+        <tr><th scope="row">Governments gave less</th><td class="red">&minus;{{l_gov}}</td></tr>
+        <tr><th scope="row">Foundations gave more</th><td>+{{l_f}}</td></tr>
+        <tr><th scope="row">Everybody else gave more</th><td>+{{l_else}}</td></tr>
+      </tbody>
+      <tfoot><tr><th scope="row">Still missing</th><td>{{l_gap}}</td></tr></tfoot>
+    </table>
+  </figure>
+</div>
+<nav class="jump" aria-label="On this page"><a href="#cuts">Who lost</a><a href="#extra">Where the extra money went</a><a href="#lookup">Look up a giver or a charity</a><a href="#waiting">Money that waits</a><a href="#helped">Did it help?</a><a href="#news">The news, checked</a><a href="#how">How I counted</a></nav>
+
+<section id="who">
+  <div class="two">
+    <div class="text">
+      <h2>Almost two of three dollars come from people</h2>
+      <p>No public list says who they are. What you can follow is the rest. A foundation has to list every grant in its tax return, and a charity has to say how much it got from governments.</p>
+      <p>That's what this page is made of.</p>
+    </div>
+    <figure class="fig">
+      <figcaption>Who gave in 2025, in billions of dollars</figcaption>
+      <table class="bars"><tbody>{{source_rows}}</tbody></table>
+      <p class="small">An estimate by Giving USA.</p>
+    </figure>
+  </div>
+</section>
+
+<section id="cuts">
+  <h2>The cuts hit work abroad. Most others don't show it yet</h2>
+  <p>Every year a charity writes down how much it got from governments: federal, state, local and foreign. I compared the same charities from one year to the next, once for 2025 and once for 2024, before the cuts.</p>
+  <div class="scroll"><table class="sheet cuts">
+    <thead><tr><th rowspan="2">Money from governments</th><th colspan="2" class="r">Work abroad</th><th colspan="2" class="r">All others</th></tr><tr><th class="r">2024</th><th class="r">2025</th><th class="r">2024</th><th class="r">2025</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">The whole sum</th><td class="r">{{a_total_b}}</td><td class="r win">{{a_total}}</td><td class="r">{{r_total_b}}</td><td class="r">{{r_total}}</td></tr>
+      <tr><th scope="row">The charity in the middle</th><td class="r">{{a_median_b}}</td><td class="r win">{{a_median}}</td><td class="r">{{r_median_b}}</td><td class="r">{{r_median}}</td></tr>
+      <tr><th scope="row">Lost a fifth or more</th><td class="r">{{a_fifth_b}}</td><td class="r win">{{a_fifth}}</td><td class="r">{{r_fifth_b}}</td><td class="r">{{r_fifth}}</td></tr>
+      <tr><th scope="row">Charities</th><td class="r">{{a_n_b}}</td><td class="r">{{a_n}}</td><td class="r">{{r_n_b}}</td><td class="r">{{r_n}}</td></tr>
+    </tbody>
+  </table></div>
+  <p class="small">Charities that had at least $100,000 from governments the year before. "Work abroad" are American ones that the IRS files under international and foreign affairs.</p>
+  <p>Look at the third row. About one in three charities loses a fifth or more of its government money in any year, and 2025 was no worse for those that work at home. For those that work abroad it was more than half.</p>
+  <p>It may still be coming. {{s_n}} charities end their year in spring and have already filed for 2026. Their government money grew {{s_24}} in 2024, fell {{s_25}} in 2025 and fell {{s_26}} in 2026.</p>
+  <h3 class="sub">Work abroad: the ten that lost the most</h3>
+  <div class="scroll"><table class="sheet ten">
+    <thead><tr><th rowspan="2">In millions of dollars</th><th colspan="3" class="r">From governments</th><th colspan="2" class="r">From foundations</th></tr><tr><th class="r">2024</th><th class="r">2025</th><th class="r">Change</th><th class="r">2024</th><th class="r">2025</th></tr></thead>
+    <tbody>{{ten_rows}}</tbody>
+  </table></div>
+</section>
+
+<section id="extra">
+  <h2>Foundations gave {{f_pct}} more. Where did it go?</h2>
+  <div class="two">
+    <div class="text">
+      <p>{{f_n}} private foundations filed for both years. They gave {{f_25}} in 2025, {{f_rise}} more than in 2024. Ten of them make up more than a third of the rise, with Lilly Endowment first.</p>
+      <p>The one in the middle gave {{f_median}} more, after {{f_median_b}} the year before.</p>
+    </div>
+    <figure class="fig">
+      <figcaption>What private foundations gave, in billions of dollars</figcaption>
+      <div id="years"></div>
+      <p class="small">Not adjusted for inflation. The IRS has no table for years that ended in 2016 to 2018.</p>
+    </figure>
+  </div>
+  <figure class="fig causes">
+    <figcaption>More or less than in 2024, in billions of dollars</figcaption>
+    {{cause_chart}}
+    <p class="small">Governments: {{g_n}} charities. Foundations: {{named_n}} that list who got their grants in both years.</p>
+  </figure>
+  <p>More of it went to other funds than to any cause, {{o_rise}}. The 40 largest sponsors of donor-advised funds got {{d_rise}} more, and there <a href="#waiting">it can wait</a>.</p>
+  <p>Causes abroad got {{w_rise}} more. But {{w_away}} of that went straight to organizations outside the US. The {{aid_n}} American charities that lost {{l_gov_b}} got ${{l_f}} million of it.</p>
+  <p>Government offices abroad, most of them health ministries in Africa, got {{go_25}}, twice as much as in 2024. Nine of ten of these dollars came from one giver, the Susan Thompson Buffett Foundation. It works on reproductive health, and it <a href="https://www.philanthropy.com/news/buffetts-secretive-foundation-is-remaking-itself-not-everyone-approves/">turned to ministries</a> years before the cuts.</p>
+  <figure class="fig abroad">
+    <figcaption>Foundation money that left the country in 2025, in millions of dollars</figcaption>
+    <table class="bars"><tbody>{{abroad_rows}}</tbody></table>
+    <p class="small">By the address in the return. Switzerland leads because the World Health Organization, Gavi and the Global Fund are in Geneva.</p>
+  </figure>
+</section>
+
+<section id="lookup">
+  <h2>Look up a giver or a charity</h2>
+  <p>The 100 biggest foundations gave {{share100}} of the money in 2025, the 1,000 biggest {{share1000}}. One in four made no grant at all, and some of those run a museum or a program of their own.</p>
+  <div class="controls">
+    <div class="seg" role="group" aria-label="Which list"><button type="button" data-list="givers" aria-pressed="true">1,000 givers</button><button type="button" data-list="receivers" aria-pressed="false">3,000 charities</button></div>
+    <div class="field find"><label for="q">Name or state</label><input id="q" type="search" placeholder="Ford, Feeding America, Texas" autocomplete="off" spellcheck="false"></div>
+  </div>
+  <div id="list">{{first_rows}}</div>
+  <p class="more"><button class="btn" type="button" id="more">Show 20 more</button> <span class="small" id="count" role="status">The 10 biggest of 1,000</span></p>
+  <p class="small">Givers are private foundations, by the grants in their return for the year that ended in 2025. For a charity you see what the returns of all {{fnd_n}} foundations say it got. Where I couldn't match a spelling the grant is missing, so a charity can have got more. Every name opens its returns at ProPublica. Looking for money for a charity around Washington? <a href="https://akbknight.github.io/foundation-finder/">This page</a> shows which foundations take applications.</p>
+  <p class="small">{{med_word}} of the twelve biggest givers on paper are drug makers' programs that hand out their own medicine, {{med}} in 2025 at the price they put on it. They aren't in any sum on this page.</p>
+</section>
+
+<section id="waiting">
+  <h2>Money that waits</h2>
+  <div class="two">
+    <div class="text">
+      <p>You put money in a donor-advised fund, get your tax break today, and say later which charity it goes to. <a href="https://news.bloomberglaw.com/daily-tax-report/how-grantors-navigate-donor-advised-fund-payout-and-privacy-rules">No federal law says when.</a></p>
+      <p>In 2025 {{d_got}} went in and {{d_gave}} came out. {{d_held}} was still in there at the end, more than twice as much as in 2020.</p>
+      <p>Private foundations own five times as much, {{assets}}. The law wants about 5% a year out of them, and their grants came to {{payout}}.</p>
+    </div>
+    <figure class="fig">
+      <figcaption>Donor-advised funds, in billions of dollars a year</figcaption>
+      <div id="funds"></div>
+      <div class="keys"><span style="--k:var(--c1)">Went in</span><span style="--k:var(--c3)">Came out, to charities and other funds</span></div>
+      <details class="nums"><summary>The numbers</summary><div class="scroll"><table class="sheet tight"><thead><tr><th>Year</th><th class="r">Went in</th><th class="r">Came out</th><th class="r">Held at the end</th><th class="r">Sponsors</th></tr></thead><tbody>{{fund_rows}}</tbody></table></div></details>
+    </figure>
+  </div>
+  <h3 class="sub">The ten biggest sponsors</h3>
+  <div class="scroll"><table class="sheet tight"><thead><tr><th>In billions of dollars, 2025</th><th class="r">Went in</th><th class="r">Came out</th><th class="r">Held at the end</th></tr></thead><tbody>{{sponsor_rows}}</tbody></table></div>
+  <p class="small">Vanguard Charitable isn't in any of these numbers for 2025, because its return isn't online yet. It held $21.9 billion a year earlier.</p>
+</section>
+
+<section id="helped">
+  <h2>Did it help?</h2>
+  <p>A return says what was paid and nothing about what came of it. These studies measured it, for old gifts and new ones, and for one that failed.</p>
+  <div class="scroll"><table class="sheet blocks studies"><thead><tr><th>When</th><th>The gift</th><th>What came of it</th></tr></thead><tbody>{{study_rows}}</tbody></table></div>
+  <p class="small">From the abstracts of the papers and the summaries of the two reports.</p>
+</section>
+
+<section id="news">
+  <h2>The news, held against the returns</h2>
+  <div class="scroll"><table class="sheet blocks news"><thead><tr><th>Date</th><th>What the news says</th><th>What the returns say</th></tr></thead><tbody>{{news_rows}}</tbody></table></div>
+</section>
+
+<section id="how" class="text">
+  <h2>How I counted</h2>
+  <p>The IRS puts the tax returns of nonprofits online. I used {{n_soi}} returns in its yearly tables for 2012 to 2025, its list of {{n_listed}} e-filed returns, {{n_lines}} grants from the returns of all private foundations for 2024 and 2025, and the government line in {{n_990}} returns of charities. Everything that was online on December 18, 2026 is in.</p>
+  <p>A year is the year in which a return's own year ended. For government money I only compared charities with more than $1 million in revenue that filed for both years, each time for twelve months. Charities that closed or are late with their return aren't in it, so the real loss is probably bigger. I left out eight groups that share the EPA's $20 billion climate fund, because billions went in and out there while courts fought over it.</p>
+  <p>Foundations write names by hand and give no tax number. I matched them with the IRS list of charities by name and state, and found {{found}} of the dollars that stayed in the US. The cause comes from that list, and for {{by_words}} of the money from words in the name. Grants to single people are only counted as a sum, and no name of a person who got one is in the data.</p>
+  <p>Two trusts only hold the money of the Gates and the Kellogg foundation, so I counted that money once. My sum for 2024 is at {{check24}} of what the IRS's own table says.</p>
+  <p>Programs read the returns, and I built them with Claude, an AI model. The code and every number are in <a href="https://github.com/akbknight/who-gives">the repo</a>. If you find a mistake, write me.</p>
+</section>
+</main>
+<footer class="foot"><div class="wrap"><span>Made by <a href="https://akbknight.github.io/">Akshay Kumar</a>, <a href="mailto:ak8335a@american.edu">ak8335a@american.edu</a></span><button class="link" type="button" data-theme-button>Switch to dark</button></div></footer>
+<script src="assets/greenbar.js"></script>
+<script>window.CHARTS = {{charts_json}};</script>
+<script src="src/rows.js"></script>
+<script src="src/page.js"></script>
+</body>
+</html>

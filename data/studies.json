@@ -1,0 +1,58 @@
+[
+ {
+  "years": "From 1910",
+  "gift": "John D. Rockefeller paid to get rid of hookworm in the South.",
+  "result": "More children went to school and learned to read, most of all where the worm had been common. Later they earned more.",
+  "study": "Bleakley 2007",
+  "url": "https://doi.org/10.1162/qjec.121.1.73"
+ },
+ {
+  "years": "1914 to 1931",
+  "gift": "Julius Rosenwald's fund built almost 5,000 schools for Black children in the rural South.",
+  "result": "More years of school, better reading and better test scores. The counties that were worst off gained the most.",
+  "study": "Aaronson and Mazumder 2011",
+  "url": "https://doi.org/10.1086/662962"
+ },
+ {
+  "years": "Early 1900s",
+  "gift": "The Duke Endowment helped communities build and equip modern hospitals.",
+  "result": "Fewer babies died, and Black babies gained more than white ones. Fewer people died later in life too.",
+  "study": "Hollingsworth and others 2024",
+  "url": "https://doi.org/10.1257/aer.20230008"
+ },
+ {
+  "years": "1883 to 1919",
+  "gift": "Andrew Carnegie paid for more than 1,500 public libraries.",
+  "result": "Towns that built one had 10 to 12% more patents over the next 20 years than towns that were offered one and said no.",
+  "study": "Berkes and Nencka 2026",
+  "url": "https://doi.org/10.1162/rest_a_01446"
+ },
+ {
+  "years": "An experiment",
+  "gift": "10,500 poor households in rural Kenya got about $1,000 each, once.",
+  "result": "Every dollar added about $2.50 to the local economy. Neighbors who got nothing did better too, and prices hardly rose.",
+  "study": "Egger and others 2022",
+  "url": "https://doi.org/10.3982/ecta17945"
+ },
+ {
+  "years": "Since 2019",
+  "gift": "MacKenzie Scott gives large sums without conditions.",
+  "result": "Two years later the charities had twice as many months of savings as similar ones. 88% of their leaders saw nothing bad come of it, but that's their own word.",
+  "study": "Center for Effective Philanthropy",
+  "url": "https://cep.org/report-backpacks/breaking-the-mold-the-transformative-effect-of-mackenzie-scotts-big-gifts/"
+ },
+ {
+  "years": "2009 to 2016",
+  "gift": "The Gates Foundation paid three school districts and four charter networks to rate and pay teachers by results.",
+  "result": "It missed its goals. Test scores and dropout rates weren't much better than at similar schools.",
+  "study": "RAND 2018",
+  "url": "https://www.rand.org/pubs/research_reports/RR2242.html"
+ },
+ {
+  "years": "2001 to 2021",
+  "gift": "USAID, to compare. That's the government's money, and it was cut in 2025.",
+  "result": "Linked to almost 92 million fewer deaths. If the cuts stay, the authors expect 14 million more by 2030, with a range from 8 to 20 million.",
+  "study": "Cavalcanti and others 2025",
+  "url": "https://doi.org/10.1016/S0140-6736(25)01186-9"
+ }
+]

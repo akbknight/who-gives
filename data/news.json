@@ -1,0 +1,86 @@
+[
+ {
+  "date": "2026-12-29",
+  "source": "Fortune",
+  "url": "https://fortune.com/article/bill-gates-10-billion-nonprofit-lobbying-gates-foundation/",
+  "says": "Bill Gates put $10.2 billion into a second nonprofit, Gates Global Philanthropy. Unlike his foundation, it may lobby.",
+  "returns": "It's in the list: $10.16 billion came in during 2025 and $5.1 million went out."
+ },
+ {
+  "date": "2026-12-21",
+  "source": "Chronicle of Philanthropy",
+  "url": "https://www.philanthropy.com/news/federal-grants-to-nonprofits-fell-by-nearly-24-in-two-years-analysis-shows/",
+  "says": "Federal grants to nonprofits fell by almost 24% in two years, counted from the government's own list of awards.",
+  "returns": "All governments together, states and cities too, gave the same charities {{all_total}} less in 2025. Charities mostly book a grant as they spend it, so an award that never came shows up later."
+ },
+ {
+  "date": "2026-12-18",
+  "source": "Chronicle of Philanthropy",
+  "url": "https://www.philanthropy.com/news/federal-cuts-sent-nonprofits-to-foundations-and-many-came-away-empty-handed/",
+  "says": "57% of nonprofits have a hard time getting money from foundations.",
+  "returns": "Foundations gave {{f_rise}} more in 2025, and more of it went to other funds than to any cause."
+ },
+ {
+  "date": "2026-12-18",
+  "source": "Fortune",
+  "url": "https://fortune.com/2026/12/18/billion-dollar-donations-2026-ken-griffin-warren-buffett-phil-knight-and-mackenzie-scott/",
+  "says": "Eight gifts of $1 billion or more in 2026, after one in 2025. Four are Warren Buffett's, all to his family's foundations.",
+  "returns": "The returns for 2026 come in 2027, so I can't check these yet."
+ },
+ {
+  "date": "2026-12-08",
+  "source": "Chronicle of Philanthropy",
+  "url": "https://www.philanthropy.com/news/buffetts-secretive-foundation-is-remaking-itself-not-everyone-approves/",
+  "says": "The Susan Thompson Buffett Foundation dropped old partners and pays African health ministries instead, $276 million to the six that got the most in 2025.",
+  "returns": "I count {{buffett_six}} for the same six. All government offices abroad got {{buffett_25}} from it, after {{buffett_24}} in 2024."
+ },
+ {
+  "date": "2026-12-08",
+  "source": "Chronicle of Philanthropy",
+  "url": "https://www.philanthropy.com/news/daf-giving-hits-record-75-6b-as-assets-near-395b/",
+  "says": "Donor-advised funds paid out a record $75.6 billion in 2025 and hold almost $395 billion. The share they pay out fell from 25% to 23.1%.",
+  "returns": "I get {{d_gave}} and {{d_held}}, without Vanguard Charitable. Its return for 2025 isn't online yet, and it held $21.9 billion a year earlier."
+ },
+ {
+  "date": "2026-10-14",
+  "source": "Urban Institute",
+  "url": "https://www.urban.org/research/publication/prevalence-persistence-and-financial-implications-government-funding",
+  "says": "35% of nonprofits had a government grant cut, delayed or frozen in 2025.",
+  "returns": "{{rest_fifth}} of the charities that work at home lost a fifth or more of their government money in 2025. In 2024 it was {{rest_fifth_b}}. Money that came late but came isn't a loss in a return."
+ },
+ {
+  "date": "2026-07-06",
+  "source": "Candid",
+  "url": "https://candid.org/blogs/foundation-payout-rate-giving-forecast/",
+  "says": "The foundation in the middle gave 5.8% more in 2025. Most still pay out about 5% of what they own.",
+  "returns": "I get {{f_median}} more for the one in the middle, from {{f_n}} private foundations. Candid's number comes from 466, and community foundations are in it."
+ },
+ {
+  "date": "2026-07-01",
+  "source": "Bloomberg in the News Tribune",
+  "url": "https://www.newstribune.com/news/2026/jul/01/zepbound-craze-fuels-13-billion-windfall-for/",
+  "says": "Lilly Endowment grew with the price of Eli Lilly's weight-loss drugs to $105 billion and gave $3.85 billion in 2025.",
+  "returns": "$105.9 billion, and $3.86 billion in 2,285 grants. In 2024 it gave $2.26 billion."
+ },
+ {
+  "date": "2026-06",
+  "source": "Giving USA",
+  "url": "https://givingusa.org/giving-usa-charitable-giving-rose-to-617-20-billion-in-2025-surpassing-the-600-billion-mark-for-the-first-time/",
+  "says": "Foundations gave $117.15 billion in 2025, 5.7% more.",
+  "returns": "Private foundations alone gave {{f_2025}}. The ones that filed for both years gave {{f_pct}} more. Giving USA's number is an estimate and has community foundations in it."
+ },
+ {
+  "date": "2026-02-08",
+  "source": "Panorama Global",
+  "url": "https://panoramaglobal.org/knowledge-center/articles/panorama-global-releases-fifth-annual-analysis-of-mackenzie-scotts-giving/",
+  "says": "MacKenzie Scott gave $7.17 billion in 186 gifts in 2025, her biggest year.",
+  "returns": "No nonprofit in the list carries her name or Yield Giving's. Her gifts only show at the charities that got them."
+ },
+ {
+  "date": "2025-12-03",
+  "source": "Gates Foundation",
+  "url": "https://www.gatesfoundation.org/about/newsroom/press-releases/2025/12/goalkeepers-child-deaths-rising-high-impact-solutions",
+  "says": "Aid for health fell by 26.9% in 2025, and 4.8 million children will die before they turn five, 200,000 more than in 2024.",
+  "returns": "The Gates Foundation itself paid {{gates_25}} in grants in 2025, {{gates_rise}} more than in 2024."
+ }
+]
